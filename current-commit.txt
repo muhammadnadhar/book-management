@@ -1,0 +1,3 @@
+commit 1 - fist projek , praktikum 2 , praktikum 3 
+- add : structure folder dan halaman awal 
+- add : database , module , factory , seeder  

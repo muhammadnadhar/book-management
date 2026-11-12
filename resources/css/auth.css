@@ -1,0 +1,319 @@
+/* Reset & Base Typography */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-page: #f8fafc;
+    --bg-card: #ffffff;
+    --navy-primary: #111827;
+    --navy-hover: #1e293b;
+    --navy-book: #0f172a;
+    --gold-badge-bg: #fef3c7;
+    --gold-badge-text: #b45309;
+    --gold-accent: #d97706;
+    --text-main: #0f172a;
+    --text-muted: #64748b;
+    --border-color: #e2e8f0;
+    --danger-bg: #fee2e2;
+    --danger-text: #dc2626;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    line-height: 1.5;
+}
+
+/* Container Utama */
+.auth-wrapper {
+    width: 100%;
+    max-width: 960px;
+}
+
+.auth-card {
+    background-color: var(--bg-card);
+    border-radius: 16px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.05), 
+                0 8px 10px -6px rgba(15, 23, 42, 0.02);
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    overflow: hidden;
+}
+
+/* Bagian Kiri: Form */
+.auth-form-section {
+    padding: 48px;
+}
+
+.badge-pill {
+    display: inline-block;
+    background-color: var(--gold-badge-bg);
+    color: var(--gold-badge-text);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 9999px;
+    margin-bottom: 16px;
+}
+
+.auth-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--text-main);
+    letter-spacing: -0.02em;
+    margin-bottom: 8px;
+}
+
+.auth-subtitle {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-bottom: 28px;
+}
+
+/* Alert Error */
+.alert-error {
+    background-color: var(--danger-bg);
+    color: var(--danger-text);
+    font-size: 13px;
+    font-weight: 500;
+    padding: 12px 14px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* Form Elements */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.label-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-main);
+    margin-bottom: 6px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 11px 14px;
+    font-size: 14px;
+    font-family: inherit;
+    color: var(--text-main);
+    background-color: #ffffff;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input::placeholder {
+    color: #94a3b8;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: var(--navy-primary);
+    box-shadow: 0 0 0 3px rgba(15, 23, 42, 0.08);
+}
+
+.link-subtle {
+    font-size: 12px;
+    color: var(--text-muted);
+    text-decoration: none;
+    margin-bottom: 6px;
+}
+
+.link-subtle:hover {
+    color: var(--navy-primary);
+    text-decoration: underline;
+}
+
+/* Remember Me Checkbox */
+.form-remember {
+    margin-bottom: 24px;
+}
+
+.checkbox-container {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: var(--text-muted);
+    cursor: pointer;
+}
+
+.checkbox-container input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--navy-primary);
+    cursor: pointer;
+}
+
+/* Buttons (Senada dengan "Dapatkan Hardcopy" & "Baca Sampel Gratis") */
+.form-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 12px 20px;
+    background-color: var(--navy-primary);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid var(--navy-primary);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn-primary:hover {
+    background-color: var(--navy-hover);
+}
+
+.btn-primary:active {
+    transform: scale(0.99);
+}
+
+.btn-secondary {
+    display: block;
+    width: 100%;
+    padding: 11px 20px;
+    background-color: #ffffff;
+    color: var(--text-main);
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.btn-secondary:hover {
+    background-color: #f8fafc;
+    border-color: var(--navy-primary);
+}
+
+/* Footer Link */
+.auth-footer {
+    margin-top: 28px;
+    font-size: 13px;
+    color: var(--text-muted);
+    text-align: center;
+}
+
+.link-bold {
+    color: var(--navy-primary);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.link-bold:hover {
+    text-decoration: underline;
+}
+
+/* Bagian Kanan: Mockup Buku */
+.auth-visual-section {
+    background-color: #f1f5f9;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-left: 1px solid var(--border-color);
+}
+
+.book-mockup {
+    width: 210px;
+    height: 290px;
+    background-color: var(--navy-book);
+    border-radius: 6px 12px 12px 6px;
+    padding: 14px;
+    box-shadow: -8px 12px 24px rgba(15, 23, 42, 0.18);
+    display: flex;
+    margin-bottom: 24px;
+}
+
+.book-border {
+    border: 1px solid rgba(217, 119, 6, 0.55);
+    width: 100%;
+    height: 100%;
+    padding: 20px 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.book-publisher {
+    font-size: 9px;
+    letter-spacing: 0.15em;
+    color: var(--gold-accent);
+    font-weight: 600;
+}
+
+.book-cover-title {
+    color: #f8fafc;
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    line-height: 1.4;
+}
+
+.book-cover-title span {
+    color: var(--gold-accent);
+    font-weight: 700;
+}
+
+.book-divider {
+    width: 32px;
+    height: 2px;
+    background-color: #cbd5e1;
+}
+
+.book-author {
+    font-size: 11px;
+    color: #cbd5e1;
+}
+
+.visual-caption {
+    font-size: 12px;
+    color: var(--text-muted);
+    text-align: center;
+    max-width: 240px;
+}
+
+/* Responsif untuk Tablet & HP */
+@media (max-width: 768px) {
+    .auth-card {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-visual-section {
+        display: none;
+    }
+
+    .auth-form-section {
+        padding: 32px 24px;
+    }
+}

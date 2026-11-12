@@ -1,0 +1,396 @@
+/* --- Reset & Variabel Dasar --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #0f172a;   /* Biru gelap elegan */
+    --secondary-color: #d97706; /* Amber/Emas untuk aksen */
+    --text-color: #334155;
+    --text-muted: #64748b;
+    --light-bg: #f8fafc;
+    --white: #ffffff;
+    --border-color: #e2e8f0;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    color: var(--text-color);
+    background-color: var(--light-bg);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* --- Header & Navigasi --- */
+header {
+    background-color: var(--white);
+    padding: 18px 0;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.logo span {
+    color: var(--secondary-color);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: var(--secondary-color);
+    font-weight: 600;
+}
+
+/* --- Tombol / Buttons --- */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: none;
+    font-size: 14px;
+}
+
+.btn-secondary {
+    background-color: var(--secondary-color);
+    color: var(--white);
+}
+
+.btn-secondary:hover {
+    background-color: #b45309;
+}
+
+.btn-outline-sm {
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    padding: 8px 16px;
+    font-size: 13px;
+}
+
+.btn-outline-sm:hover {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.btn-danger {
+    background-color: #dc2626;
+    color: var(--white);
+}
+
+.btn-danger:hover {
+    background-color: #b91c1c;
+}
+
+/* --- Main Section & Page Header --- */
+.main-section {
+    padding: 120px 0 60px 0;
+}
+
+.badge {
+    background-color: #fef3c7;
+    color: var(--secondary-color);
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.page-header h1 {
+    font-size: 32px;
+    color: var(--primary-color);
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 15px;
+    color: var(--text-muted);
+}
+
+/* --- Layout Detail Buku (Show) --- */
+.detail-card {
+    background-color: var(--white);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05);
+    padding: 40px;
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 45px;
+    align-items: start;
+}
+
+/* --- Kolom Kiri: Mockup Sampul Buku --- */
+.detail-cover-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--light-bg);
+    padding: 30px 20px;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+}
+
+.book-mockup-detail {
+    width: 230px;
+    height: 330px;
+    background-color: var(--primary-color);
+    border-radius: 4px 12px 12px 4px;
+    box-shadow: 12px 16px 26px rgba(15, 23, 42, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-left: 8px solid #1e293b;
+    margin-bottom: 24px;
+}
+
+.book-cover-detail {
+    border: 2px solid rgba(217, 119, 6, 0.45);
+    width: 85%;
+    height: 89%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--white);
+    padding: 22px 16px;
+    text-align: center;
+}
+
+.detail-publisher-tag {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--secondary-color);
+    font-weight: 700;
+}
+
+.book-cover-detail h3 {
+    font-size: 18px;
+    line-height: 1.35;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--white);
+    word-break: break-word;
+}
+
+.cover-line-detail {
+    width: 40px;
+    height: 2.5px;
+    background-color: var(--secondary-color);
+    margin: 8px auto;
+}
+
+.cover-author-detail {
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+.detail-year-tag {
+    font-size: 11px;
+    opacity: 0.65;
+    letter-spacing: 1px;
+}
+
+/* --- Status Stok --- */
+.stock-status-box {
+    text-align: center;
+    width: 100%;
+    padding-top: 15px;
+    border-top: 1px solid var(--border-color);
+}
+
+.status-label {
+    display: block;
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+    font-weight: 500;
+}
+
+.stock-badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.stock-safe {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.stock-low {
+    background-color: #fef3c7;
+    color: #b45309;
+}
+
+.stock-empty {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+/* --- Kolom Kanan: Metadata & Sinopsis --- */
+.isbn-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.isbn-badge {
+    font-family: monospace;
+    background-color: #f1f5f9;
+    color: var(--primary-color);
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    border: 1px solid #cbd5e1;
+}
+
+.timestamp-text {
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.detail-book-title {
+    font-size: 30px;
+    color: var(--primary-color);
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 6px;
+}
+
+.detail-book-author {
+    font-size: 16px;
+    color: var(--text-muted);
+    margin-bottom: 25px;
+}
+
+.detail-book-author strong {
+    color: var(--secondary-color);
+}
+
+/* --- Grid Metadata 2x2 --- */
+.meta-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    background-color: var(--light-bg);
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    margin-bottom: 28px;
+}
+
+.meta-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.meta-label {
+    font-size: 12px;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.meta-value {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+/* --- Sinopsis --- */
+.synopsis-section h3 {
+    font-size: 17px;
+    color: var(--primary-color);
+    font-weight: 700;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--secondary-color);
+    display: inline-block;
+}
+
+.synopsis-content {
+    font-size: 15px;
+    color: var(--text-color);
+    line-height: 1.75;
+    text-align: justify;
+}
+
+/* --- Responsif Mobile --- */
+@media (max-width: 968px) {
+    header {
+        position: relative;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .main-section {
+        padding: 40px 0;
+    }
+
+    .detail-card {
+        grid-template-columns: 1fr;
+        padding: 25px;
+        gap: 30px;
+    }
+
+    .meta-grid {
+        grid-template-columns: 1fr;
+    }
+}
